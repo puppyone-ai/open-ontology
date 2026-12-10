@@ -20,7 +20,7 @@ path = "src/main.rs"
 
 [dependencies]
 pi-harness = { path = "../pi-harness" }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.151"
 sha2 = { version = "=0.10.9", default-features = false, features = ["std"] }
 tokio = { version = "=1.53.1", default-features = false, features = ["io-util", "macros", "net", "process", "rt-multi-thread", "sync", "time", "fs"] }

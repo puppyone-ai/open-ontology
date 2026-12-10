@@ -11,7 +11,7 @@ arrow-buffer = "=60.1.0"
 arrow-ipc = "=60.1.0"
 arrow-schema = "=60.1.0"
 serde_json = "=1.0.151"
-serde = "=1.0.229"
+serde = "=1.0.228"
 bson = "=2.15.0"
 mongocrypt = { version = "=0.3.2", default-features = false }
 

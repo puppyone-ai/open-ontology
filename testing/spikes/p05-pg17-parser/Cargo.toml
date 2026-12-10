@@ -15,7 +15,7 @@ test-hooks = []
 
 [dependencies]
 pg_query = "=6.2.0"
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.151"
 libc = "=0.2.189"
 
@@ -26,7 +26,7 @@ find-msvc-tools = "=0.1.13"
 lazy_static = "=1.5.0"
 
 [dev-dependencies]
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.151"
 
 [lib]

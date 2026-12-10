@@ -23,7 +23,7 @@ base64 = "=0.23.1"
 httparse = "=1.10.1"
 reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "http2"] }
 rustls = { version = "=0.23.45", default-features = false, features = ["std", "tls12", "aws-lc-rs"] }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
 sha2 = { version = "=0.10.9", default-features = false, features = ["std"] }
 tokio = { version = "=1.53.1", default-features = false, features = ["macros", "net", "rt", "time", "io-util", "sync"] }

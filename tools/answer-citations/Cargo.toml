@@ -10,7 +10,7 @@ description = "Check answer citations against local query-pg audit receipts."
 [workspace]
 
 [dependencies]
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
 
 [lints.rust]

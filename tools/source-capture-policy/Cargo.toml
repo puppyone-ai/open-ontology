@@ -18,7 +18,7 @@ path = "src/main.rs"
 [dependencies]
 cdc-offset-store = { path = "../cdc-offset-store" }
 cdc-spool = { path = "../cdc-spool" }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.151"
 
 [dev-dependencies]

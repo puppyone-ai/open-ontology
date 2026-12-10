@@ -13,7 +13,7 @@ description = "Trusted-operator natural-language proposal and reviewed query-pg 
 [dependencies]
 answer-citations = { path = "../answer-citations", version = "=0.1.0" }
 reqwest = { version = "=0.13.5", default-features = false, features = ["rustls", "http2"] }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
 sha2 = { version = "=0.10.9", default-features = false, features = ["std"] }
 tokio = { version = "=1.53.1", default-features = false, features = ["rt", "macros", "net", "time", "io-util", "sync"] }
