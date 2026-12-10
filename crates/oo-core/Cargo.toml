@@ -8,7 +8,7 @@ rust-version.workspace = true
 version.workspace = true
 
 [dependencies]
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 # arbitrary_precision keeps JSON number lexemes as strings. It is workspace-wide
 # for this pin. float_roundtrip stays off here; jsonschema enables it for its
 # own dependency edge. Amounts still deserialize only from decimal strings.

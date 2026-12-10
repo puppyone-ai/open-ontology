@@ -11,7 +11,7 @@ description = "Async Pi RPC harness adapter. Development local process only. Doe
 resolver = "3"
 
 [dependencies]
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = "=1.0.151"
 tokio = { version = "=1.53.1", default-features = false, features = ["macros", "rt-multi-thread", "sync", "time"] }
 

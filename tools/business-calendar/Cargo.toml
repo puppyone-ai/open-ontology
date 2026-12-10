@@ -14,7 +14,7 @@ description = "Resolve one validated OOS calendar at one explicit instant."
 oo-core = { path = "../../crates/oo-core", version = "=0.1.0" }
 chrono = { version = "=0.4.45", default-features = false, features = ["std"] }
 chrono-tz = { version = "=0.10.4", default-features = false, features = ["std"] }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
 sha2 = { version = "=0.10.9", default-features = false, features = ["std"] }
 

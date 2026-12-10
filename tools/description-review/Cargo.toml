@@ -13,7 +13,7 @@ version = "0.1.0"
 [dependencies]
 oo-builder = { path = "../../crates/oo-builder", version = "=0.1.0" }
 oo-core = { path = "../../crates/oo-core", version = "=0.1.0" }
-serde = { version = "=1.0.229", features = ["derive"] }
+serde = { version = "=1.0.228", features = ["derive"] }
 serde_json = { version = "=1.0.151", features = ["arbitrary_precision"] }
 
 [dev-dependencies]
