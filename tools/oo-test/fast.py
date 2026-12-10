@@ -369,6 +369,13 @@ def main(argv=None):
     root.mkdir(parents=True, mode=0o700)
     report = {"format": "oo-fast/v1", "run_id": args.run_id, "day": str(args.day),
               "selection": selection, "layers": {}}
+    if selection is not None and not args.engines and not args.suite:
+        # Nothing the change touches maps to a cell (docs, specs): no engine
+        # runs, which is a verdict of its own rather than an empty failure.
+        report.update(status="not_impacted", wall_seconds=0.0)
+        runner.write_json(root / "fast-report.json", report)
+        print(json.dumps({k: report[k] for k in ("run_id", "status", "wall_seconds")}))
+        return 0
     sha = subprocess.check_output(["git", "rev-parse", "HEAD"], cwd=ROOT, text=True).strip()
     report["sha"] = sha
     started = time.monotonic()
