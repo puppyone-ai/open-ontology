@@ -52,6 +52,12 @@ def test_ledger_cli_with_git_repo(tmp_path):
     assert cl.main(["--repo", str(r), "--ref", "HEAD"]) == 1
     # --base limits history: pre-base Plans are not demanded in the ledger
     assert cl.main(["--repo", str(r), "--ref", "HEAD", "--base", "HEAD"]) == 1  # merged card 02 w/o commit
+    # ...but a row merged before the base is still satisfied by its earlier commit
+    led.write_text(HEAD + row("SO-B-S1-01"))
+    commit(r, "b\n\nPlan: SO-SPEC")
+    assert cl.main(["--repo", str(r), "--ref", "HEAD", "--base", "HEAD~1"]) == 1  # SO-SPEC has no row
+    led.write_text(HEAD + row("SO-B-S1-01") + row("SO-SPEC", "in_progress"))
+    assert cl.main(["--repo", str(r), "--ref", "HEAD", "--base", "HEAD~1"]) == 0
     assert cl.main(["--repo", str(r), "--ledger", "missing.md"]) == 2
 
 
