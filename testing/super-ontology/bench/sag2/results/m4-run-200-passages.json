@@ -1,0 +1,58 @@
+{
+  "entities": 302,
+  "facts": 76,
+  "facts_by_origin": [
+    [
+      "llm",
+      17
+    ],
+    [
+      "rule",
+      344
+    ]
+  ],
+  "files": 200,
+  "jobs": [
+    [
+      "extract_llm",
+      "succeeded",
+      19
+    ],
+    [
+      "extract_rules",
+      "failed",
+      2
+    ],
+    [
+      "extract_rules",
+      "succeeded",
+      198
+    ]
+  ],
+  "model": true,
+  "published_entities": 257,
+  "published_facts": 60,
+  "seconds": 1535.90663725,
+  "states": {
+    "extract_partial": 2,
+    "published": 198
+  },
+  "usage": {
+    "drives": [
+      {
+        "cache_hits": 0,
+        "calls": 238,
+        "day": "2026-12-12",
+        "drive_id": "f542c31b-d480-4767-962f-8e44d4388c19",
+        "files_limited": 0,
+        "limit": 2000,
+        "tokens_in": 30620,
+        "tokens_out": 32792
+      }
+    ],
+    "model": {
+      "status": "ok"
+    },
+    "per_file_limit": 20
+  }
+}

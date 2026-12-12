@@ -531,3 +531,4 @@
 | L1 | SO-SIGN-L1 | 92011a799141 | 530ed9b7f8a9 | testing/super-ontology/evidence/L1/ | 2026-11-17 |
 | SO-B-S25-01 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | Interim: SAG2 local scorer scaffold, licence note, 0.6B smoke run (N=10); full runs blocked by compute and download speed |
 | SO-B-S25-02 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/chinese/ | Chinese multi-hop supplement frozen before any scored run: 40 questions, 41-passage corpus |
+| SO-B-S25-03 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | M2 zero-model on 3 datasets, Chinese supplement runs, Enterprise small tiers, M4 200-passage cost; N=100 discriminator runs pending |

@@ -1,0 +1,42 @@
+{
+ "seed": 20261212,
+ "questions": 470,
+ "gold_docs": 722,
+ "runs": 1,
+ "tiers": {
+  "A_1144": {
+   "docs": 1144,
+   "sag2_bm25_100_candidates": {
+    "R@10": 95.75,
+    "AE@10": 93.19
+   },
+   "sag2_index_build_s": 9.0,
+   "sag2_ms_per_question": 5.4,
+   "oo_bm25_1": {
+    "R@10": 95.42,
+    "AE@10": 92.98
+   },
+   "oo_graph_walk": {
+    "R@10": 95.03,
+    "AE@10": 92.55
+   }
+  },
+  "B_3000": {
+   "docs": 3000,
+   "sag2_bm25_100_candidates": {
+    "R@10": 93.9,
+    "AE@10": 91.28
+   },
+   "sag2_index_build_s": 14.3,
+   "sag2_ms_per_question": 11.5,
+   "oo_bm25_1": {
+    "R@10": 93.9,
+    "AE@10": 91.49
+   },
+   "oo_graph_walk": {
+    "R@10": 93.61,
+    "AE@10": 91.06
+   }
+  }
+ }
+}

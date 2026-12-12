@@ -1,0 +1,17 @@
+{
+ "n": 1000,
+ "files": 9811,
+ "runs": 1,
+ "ingest_s": 223.4,
+ "ms_per_question": 17.7,
+ "questions_with_no_hit": 999,
+ "truncated_responses": 994,
+ "R@1": 0.05,
+ "AE@1": 0.0,
+ "R@2": 0.05,
+ "AE@2": 0.0,
+ "R@5": 0.05,
+ "AE@5": 0.0,
+ "R@10": 0.05,
+ "AE@10": 0.0
+}
