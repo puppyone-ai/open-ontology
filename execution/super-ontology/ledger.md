@@ -529,3 +529,4 @@
 | L5 | SO-SIGN-L5（OO 侧） | 见标签 | Desktop 阶段二 | testing/super-ontology/evidence/L5/ | 2026-11-18 |
 | L2 | SO-SIGN-L2（OO 侧） | 见标签 | Desktop 阶段二 | testing/super-ontology/evidence/L2/ | 2026-11-17 |
 | L1 | SO-SIGN-L1 | 92011a799141 | 530ed9b7f8a9 | testing/super-ontology/evidence/L1/ | 2026-11-17 |
+| SO-B-S25-01 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | Interim: SAG2 local scorer scaffold, licence note, 0.6B smoke run (N=10); full runs blocked by compute and download speed |
