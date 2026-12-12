@@ -1,0 +1,40 @@
+{"id": "zh01", "set": "golden", "question": "知了客服的负责人偏好什么样的文档写法？", "supporting": ["golden/docs/Projects/知了客服.md", "golden/docs/Preferences/周若溪-文档偏好.md"]}
+{"id": "zh02", "set": "golden", "question": "星图看板现在使用的图表方案取代了哪个旧方案，旧方案当初是谁批准的？", "supporting": ["golden/docs/Projects/星图看板.md", "golden/docs/Decisions/D-2026-05-星图改用开源图表库.md", "golden/docs/Decisions/D-2026-02-星图采用自研引擎.md"]}
+{"id": "zh03", "set": "golden", "question": "灯塔迁移的负责人偏好用什么方式沟通？", "supporting": ["golden/docs/Projects/灯塔迁移.md", "golden/docs/Preferences/陈子墨-沟通偏好.md"]}
+{"id": "zh04", "set": "golden", "question": "官网改版的负责人英文名叫什么？", "supporting": ["golden/docs/Projects/官网改版.md", "golden/docs/People/孙晓棠.md"]}
+{"id": "zh05", "set": "golden", "question": "2026年6月起负责星图看板的人偏好什么样的文档？", "supporting": ["golden/docs/Projects/星图看板.md", "golden/docs/Preferences/周若溪-文档偏好.md"]}
+{"id": "zh06", "set": "golden", "question": "决定办公室迁至滨江园区的人，对会议时长有什么要求？", "supporting": ["golden/docs/Decisions/D-2026-06-办公迁至滨江.md", "golden/docs/Preferences/林远舟-会议偏好.md"]}
+{"id": "zh07", "set": "golden", "question": "取消周报后负责配置自动汇总的人，是哪个项目的核心成员？", "supporting": ["golden/docs/Decisions/D-2026-08-取消周报.md", "golden/docs/Projects/星图看板.md"]}
+{"id": "zh08", "set": "golden", "question": "知了客服采购外部模型的决定由谁做出，合同要走哪家咨询公司的评估流程？", "supporting": ["golden/docs/Decisions/D-2026-03-知了客服采购外部模型.md", "golden/docs/Notes/速记-0412.txt"]}
+{"id": "zh09", "set": "golden", "question": "8月28日速记里提到彻底取消的东西，是由谁决定取消的？", "supporting": ["golden/docs/Notes/速记-0828.txt", "golden/docs/Decisions/D-2026-08-取消周报.md"]}
+{"id": "zh10", "set": "golden", "question": "小陈把星图看板交接清单发给的那个人，现在负责哪两个项目？", "supporting": ["golden/docs/Notes/速记-0601.txt", "golden/docs/People/陈子墨.md", "golden/docs/People/周若溪.md"]}
+{"id": "zh11", "set": "golden", "question": "老林说改周四之后客户回复率变好，被周四取代的更早决定是哪一条？", "supporting": ["golden/docs/Notes/速记-0412.txt", "golden/docs/People/林远舟.md", "golden/docs/Decisions/D-2026-04-周报改为每周四发送.md", "golden/docs/Decisions/D-2026-01-周报每周五发送.md"]}
+{"id": "zh12", "set": "golden", "question": "灯塔迁移的负责人此前负责的项目，现在由谁负责？", "supporting": ["golden/docs/People/陈子墨.md", "golden/docs/Projects/星图看板.md"]}
+{"id": "zh13", "set": "golden", "question": "英文名 Ruby Zhou 的人负责的知了客服，采用了什么方案？", "supporting": ["golden/docs/People/周若溪.md", "golden/docs/Projects/知了客服.md"]}
+{"id": "zh14", "set": "golden", "question": "Tina 说设计规范下周出的那个项目，负责人是谁？", "supporting": ["golden/docs/Notes/速记-0601.txt", "golden/docs/People/孙晓棠.md", "golden/docs/Projects/官网改版.md"]}
+{"id": "zh15", "set": "golden", "question": "嘉嘉确认签约时间的园区，是由哪个决定迁入的？", "supporting": ["golden/docs/Notes/速记-0601.txt", "golden/docs/Decisions/D-2026-06-办公迁至滨江.md"]}
+{"id": "zh16", "set": "golden", "question": "周报最初规定每周几发送，最终被什么方式取代？", "supporting": ["golden/docs/Decisions/D-2026-01-周报每周五发送.md", "golden/docs/Decisions/D-2026-04-周报改为每周四发送.md", "golden/docs/Decisions/D-2026-08-取消周报.md"]}
+{"id": "zh17", "set": "golden", "question": "自研图表引擎为什么被判定作废，复盘后由谁做的决定？", "supporting": ["golden/docs/Decisions/D-2026-05-星图改用开源图表库.md", "golden/docs/Decisions/D-2026-02-星图采用自研引擎.md"]}
+{"id": "zh18", "set": "golden", "question": "偏好用文字而非电话沟通的人，目前负责哪个项目？", "supporting": ["golden/docs/Preferences/陈子墨-沟通偏好.md", "golden/docs/Projects/灯塔迁移.md"]}
+{"id": "zh19", "set": "golden", "question": "知了客服采购外部模型时被否决的方案准确率是多少，项目负责人是谁？", "supporting": ["golden/docs/Decisions/D-2026-03-知了客服采购外部模型.md", "golden/docs/Projects/知了客服.md"]}
+{"id": "zh20", "set": "golden", "question": "灯塔迁移里负责数据库迁移的成员，还是哪个项目的核心成员？", "supporting": ["golden/docs/Projects/灯塔迁移.md", "golden/docs/Projects/星图看板.md"]}
+{"id": "zh21", "set": "holdout", "question": "海图平台的负责人偏好什么样的文档写法？", "supporting": ["holdout/docs/Projects/海图平台.md", "holdout/docs/Preferences/范语桐-文档偏好.md"]}
+{"id": "zh22", "set": "holdout", "question": "磐石风控现在使用的方案取代了哪个旧方案，旧方案当初是谁批准的？", "supporting": ["holdout/docs/Projects/磐石风控.md", "holdout/docs/Decisions/D-2027-05-磐石改用边缘缓存.md", "holdout/docs/Decisions/D-2027-02-磐石采用蓝绿部署版.md"]}
+{"id": "zh23", "set": "holdout", "question": "航标系统的负责人偏好用什么方式沟通？", "supporting": ["holdout/docs/Projects/航标系统.md", "holdout/docs/Preferences/彭予宁-沟通偏好.md"]}
+{"id": "zh24", "set": "holdout", "question": "青藤数据湖的负责人英文名叫什么？", "supporting": ["holdout/docs/Projects/青藤数据湖.md", "holdout/docs/People/闵弘毅.md"]}
+{"id": "zh25", "set": "holdout", "question": "2027年6月起负责磐石风控的人偏好什么样的文档？", "supporting": ["holdout/docs/Projects/磐石风控.md", "holdout/docs/Preferences/范语桐-文档偏好.md"]}
+{"id": "zh26", "set": "holdout", "question": "决定办公室迁至山麓园区的人，对会议时长有什么要求？", "supporting": ["holdout/docs/Decisions/D-2027-06-办公迁至山麓.md", "holdout/docs/Preferences/宋芷若-会议偏好.md"]}
+{"id": "zh27", "set": "holdout", "question": "取消月报后负责配置自动汇总的人，是哪个项目的核心成员？", "supporting": ["holdout/docs/Decisions/D-2027-08-取消月报.md", "holdout/docs/Projects/磐石风控.md"]}
+{"id": "zh28", "set": "holdout", "question": "海图平台采购外部模型的决定由谁做出，供应商评估由哪家咨询公司协助？", "supporting": ["holdout/docs/Decisions/D-2027-03-海图平台采购外部模型.md", "holdout/docs/Projects/海图平台.md"]}
+{"id": "zh29", "set": "holdout", "question": "8月28日速记里提到彻底取消的东西，是由谁决定取消的？", "supporting": ["holdout/docs/Notes/速记-0828.txt", "holdout/docs/Decisions/D-2027-08-取消月报.md"]}
+{"id": "zh30", "set": "holdout", "question": "小彭把磐石风控交接清单发给的那个人，现在负责哪两个项目？", "supporting": ["holdout/docs/Notes/速记-0601.txt", "holdout/docs/People/彭予宁.md", "holdout/docs/People/范语桐.md"]}
+{"id": "zh31", "set": "holdout", "question": "月报最初规定每周几发送，最终被什么方式取代？", "supporting": ["holdout/docs/Decisions/D-2027-01-月报每周二发送.md", "holdout/docs/Decisions/D-2027-04-月报改为每周一发送.md", "holdout/docs/Decisions/D-2027-08-取消月报.md"]}
+{"id": "zh32", "set": "holdout", "question": "航标系统的负责人此前负责的项目，现在由谁负责？", "supporting": ["holdout/docs/People/彭予宁.md", "holdout/docs/Projects/磐石风控.md"]}
+{"id": "zh33", "set": "holdout", "question": "英文名 Kyle Gan 的人负责的海图平台，采用了什么方案？", "supporting": ["holdout/docs/People/范语桐.md", "holdout/docs/Projects/海图平台.md"]}
+{"id": "zh34", "set": "holdout", "question": "Pia 说设计规范下周出的那个项目，负责人是谁？", "supporting": ["holdout/docs/Notes/速记-0601.txt", "holdout/docs/People/闵弘毅.md", "holdout/docs/Projects/青藤数据湖.md"]}
+{"id": "zh35", "set": "holdout", "question": "望望确认签约时间的园区，是由哪个决定迁入的？", "supporting": ["holdout/docs/Notes/速记-0601.txt", "holdout/docs/Decisions/D-2027-06-办公迁至山麓.md"]}
+{"id": "zh36", "set": "holdout", "question": "蓝绿部署为什么被判定作废，复盘后由谁做的决定？", "supporting": ["holdout/docs/Decisions/D-2027-05-磐石改用边缘缓存.md", "holdout/docs/Decisions/D-2027-02-磐石采用蓝绿部署版.md"]}
+{"id": "zh37", "set": "holdout", "question": "偏好用文字而非电话沟通的人，目前负责哪个项目？", "supporting": ["holdout/docs/Preferences/彭予宁-沟通偏好.md", "holdout/docs/Projects/航标系统.md"]}
+{"id": "zh38", "set": "holdout", "question": "海图平台采购外部模型时被否决的方案准确率是多少，项目负责人是谁？", "supporting": ["holdout/docs/Decisions/D-2027-03-海图平台采购外部模型.md", "holdout/docs/Projects/海图平台.md"]}
+{"id": "zh39", "set": "holdout", "question": "航标系统里负责数据库迁移的成员，还是哪个项目的核心成员？", "supporting": ["holdout/docs/Projects/航标系统.md", "holdout/docs/Projects/磐石风控.md"]}
+{"id": "zh40", "set": "holdout", "question": "采用影子流量上线的项目，其负责人此前负责过什么？", "supporting": ["holdout/docs/Projects/航标系统.md", "holdout/docs/People/彭予宁.md"]}

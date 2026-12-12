@@ -1,0 +1,3 @@
+# Chinese multi-hop supplement (frozen before any scored run)
+
+40 questions (20 over the golden corpus, 20 over the holdout corpus), each with its supporting passages. The corpus is the 41 markdown/text files of both synthetic corpora (one passage per file, paths in corpus-files.txt); docx, pdf, pptx, xlsx and csv files are excluded because the zero-model lexical channels read text only. Questions and supports were written by hand from the file contents before any retrieval run; files are never edited after the commit that adds them. Both corpora share one search space, so the golden and holdout halves are distractors for each other. The corpus is tiny (41 passages), so recall here is a sanity check of the Chinese path, not a scale measurement.
