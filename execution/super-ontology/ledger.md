@@ -529,6 +529,7 @@
 | L5 | SO-SIGN-L5（OO 侧） | 见标签 | Desktop 阶段二 | testing/super-ontology/evidence/L5/ | 2026-11-18 |
 | L2 | SO-SIGN-L2（OO 侧） | 见标签 | Desktop 阶段二 | testing/super-ontology/evidence/L2/ | 2026-11-17 |
 | L1 | SO-SIGN-L1 | 92011a799141 | 530ed9b7f8a9 | testing/super-ontology/evidence/L1/ | 2026-11-17 |
-| SO-B-S25-01 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | Interim: SAG2 local scorer scaffold, licence note, 0.6B smoke run (N=10); full runs blocked by compute and download speed |
-| SO-B-S25-02 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/chinese/ | Chinese multi-hop supplement frozen before any scored run: 40 questions, 41-passage corpus |
-| SO-B-S25-03 | AU | in_progress | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | M2 zero-model on 3 datasets, Chinese supplement runs, Enterprise small tiers, M4 200-passage cost; N=100 discriminator runs pending |
+| SO-B-S25-01 | AU | review | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | Interim: SAG2 local scorer scaffold, licence note, 0.6B smoke run (N=10); full runs blocked by compute and download speed |
+| SO-B-S25-02 | AU | review | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/chinese/ | Chinese multi-hop supplement frozen before any scored run: 40 questions, 41-passage corpus |
+| SO-B-S25-03 | AU | review | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/ | M2 zero-model on 3 datasets, Chinese supplement runs, Enterprise small tiers, M4 200-passage cost; 0.6B first-100 runs done; Phase 2 and cloud runs declined by owner |
+| SO-B-S25-04 | AU | review | bench/sag2-measure | 见提交 | — | testing/super-ontology/bench/sag2/REPORT.md | Final report: first-100 runs, Not run section, conclusions |
